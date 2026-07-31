@@ -5,8 +5,8 @@
 
 set(WS_VERSION_MAJOR 2)
 set(WS_VERSION_MINOR 24)
-set(WS_VERSION_BUILD 6)
-set(WS_BUILD_TYPE "guinea_pig")
+set(WS_VERSION_BUILD 6001)
+set(WS_BUILD_TYPE "custom")
 
 # WS_APP_IDENTIFIER: Internal identifier, no spaces. Used for service names,
 #   adapter names, pipe names, and other system identifiers.

@@ -2,6 +2,11 @@
 
 ![Windscribe splash image](/windscribe_banner.jpg)
 
+> [!WARNING]
+> This is an unofficial modified build and is not produced or supported by
+> Windscribe Limited. The primary modification raises the split-tunneling
+> hostname limit.
+
 The Windscribe VPN desktop application hides your physical location, blocks ads and trackers, and keeps you safe online.  Features available in the application are:
 
 - Offers 6 different protocols to choose from, along with over 20 different connection ports:
