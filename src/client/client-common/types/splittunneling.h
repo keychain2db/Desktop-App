@@ -302,8 +302,8 @@ private:
 
 struct SplitTunneling
 {
-    static constexpr int kMaxApps = 50;
-    static constexpr int kMaxHostnames = 50;
+    static constexpr int kMaxApps = 4096;
+    static constexpr int kMaxHostnames = 4096;
     static constexpr int kMaxIpRoutes = 4096;
     static constexpr int kMaxStringLen = 4096;
 
